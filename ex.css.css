@@ -1,0 +1,31 @@
+
+body {
+    background-color: black;
+    color: white; /* changed from black to white for contrast */
+}
+
+table {
+    padding: 20px;
+    border: 20px groove #ffffff; /* you can replace this with Bootstrap border utilities if you want */
+    /* Bootstrap also provides .table-bordered for borders */
+}
+
+tr {
+    font-size: x-large;
+    background-color: cyan;
+    font-weight: bold; /* fixed from font-decoration */
+}
+
+td {
+    font-size: x-large;
+    font-style: italic; /* fixed from font-decoration */
+}
+
+h1 {
+    background-color: black;
+    color: white; /* add color for visibility */
+}
+
+
+
+
